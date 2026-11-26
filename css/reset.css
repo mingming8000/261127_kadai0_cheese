@@ -1,0 +1,14 @@
+/* ===== 最小限のモダンなリセットCSS =====
+   ブラウザごとの初期スタイルの差をなくし、扱いやすくする */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { min-height: 100vh; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img, picture, svg, video, iframe { display: block; max-width: 100%; }
+img { height: auto; }
+input, button, textarea, select { font: inherit; color: inherit; }
+button { background: none; border: none; cursor: pointer; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+fieldset { border: none; min-width: 0; }
+h1, h2, h3, h4, p { overflow-wrap: break-word; }

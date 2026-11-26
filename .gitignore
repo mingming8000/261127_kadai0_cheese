@@ -1,0 +1,7 @@
+# OSが自動で作るファイル（提出に不要）
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタの個人設定
+.vscode/

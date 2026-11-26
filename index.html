@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>チーズアカデミーTOKYO｜チーズ職人養成学校</title>
+  <meta name="description" content="チーズ職人養成学校「チーズアカデミーTOKYO」。農園での実地研修、一流講師の講義、テイスティング審査つきの卒業制作で、セカイを変えるチーズ職人へ。">
+  <meta name="theme-color" content="#ffc21a">
+
+  <!-- 文字：英字の見出しは Anton（細長く太い）、日本語の見出しは Dela Gothic One（ぽってり太い）、本文は Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- 「動きを減らす」設定でない人だけ演出をオンにする（.motion）。JSなしでも全部読める -->
+  <script>
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("motion");
+    }
+  </script>
+  <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- マウスに少し遅れて付いてくる丸（飾り。本物のカーソルは消さない） -->
+  <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- ===== ヘッダー：mix-blend-mode で、下の背景の色に合わせて色が反転する ===== -->
+  <header class="header">
+    <a class="header-logo" href="#top" aria-label="チーズアカデミーTOKYO トップへ">
+      <img src="./img/header_logo.png" alt="" width="381" height="80">
+    </a>
+    <a class="header-link" href="#contact">説明会</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-button-text">Menu</span>
+    </button>
+  </header>
+
+  <!-- 全画面メニュー（PCでもスマホでも同じ） -->
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="メインメニュー">
+      <ol class="menu-list">
+        <li><a href="#about"><span>01</span>About</a></li>
+        <li><a href="#course"><span>02</span>Course</a></li>
+        <li><a href="#numbers"><span>03</span>Numbers</a></li>
+        <li><a href="#news"><span>04</span>News</a></li>
+        <li><a href="#access"><span>05</span>Access</a></li>
+        <li><a href="#contact"><span>06</span>Contact</a></li>
+      </ol>
+    </nav>
+    <p class="menu-foot">Cheese Academy Tokyo — 東京都港区北青山3-5-6</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ===== HERO：画面いっぱいの文字 ===== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 class="hero-title" id="hero-title">
+        <span class="visually-hidden">チーズアカデミーTOKYO　セカイを変えるチーズを作ろう</span>
+        <!-- 画面用：1文字ずつ下から出てくる（JSが <span> に分ける） -->
+        <span class="hero-word" data-split aria-hidden="true">CHEESE</span>
+        <span class="hero-word hero-word-outline" data-split aria-hidden="true">ACADEMY</span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-catch">セカイを変える<br>チーズを作ろう。</p>
+        <p class="hero-lead">チーズ職人養成学校「チーズアカデミーTOKYO」。<br>農園・講義・卒業制作で、未経験からプロの作り手へ。</p>
+        <!-- ぐるぐる回る丸いバッジ（SVGの textPath で文字を円に沿わせる） -->
+        <a class="badge magnetic" href="#contact" data-cursor="Entry">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <path id="circle-path" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0" />
+            </defs>
+            <text><textPath href="#circle-path">ENTRY OPEN ✺ 説明会受付中 ✺ ENTRY OPEN ✺ 説明会受付中 ✺</textPath></text>
+          </svg>
+          <span class="badge-center">説明会<br>に行く</span>
+        </a>
+      </div>
+
+
+      <!-- チーズの穴のような丸（マウスで少しずつ動く飾り） -->
+      <div class="holes" aria-hidden="true">
+        <span class="hole" data-depth="0.6"></span>
+        <span class="hole" data-depth="1.2"></span>
+        <span class="hole" data-depth="0.9"></span>
+        <span class="hole" data-depth="1.6"></span>
+      </div>
+    </section>
+
+    <!-- ===== 流れる文字の帯（2本が交差。スクロールの速さで加速する） ===== -->
+    <div class="tickers" aria-hidden="true">
+      <div class="ticker ticker-a" data-ticker data-speed="1">
+        <div class="ticker-track">
+          <span>MAKE CHEESE ✺ CHANGE THE WORLD ✺ チーズで、セカイを変えよう ✺&nbsp;</span>
+          <span>MAKE CHEESE ✺ CHANGE THE WORLD ✺ チーズで、セカイを変えよう ✺&nbsp;</span>
+        </div>
+      </div>
+      <div class="ticker ticker-b" data-ticker data-speed="-0.8">
+        <div class="ticker-track">
+          <span>FARM ✺ LECTURE ✺ TASTING ✺ 育てる ✺ 学ぶ ✺ 作る ✺&nbsp;</span>
+          <span>FARM ✺ LECTURE ✺ TASTING ✺ 育てる ✺ 学ぶ ✺ 作る ✺&nbsp;</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== 01 ABOUT ===== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">01</span>
+          <h2 class="section-title" id="about-title"><span class="line"><span>About</span></span></h2>
+        </div>
+
+        <div class="about-grid">
+          <blockquote class="about-quote reveal">
+            <p>食卓にはいつも<br>チーズがあった。</p>
+          </blockquote>
+          <div class="about-text reveal">
+            <p class="about-lead">あの頃の当たり前を、この手で取り戻したい。</p>
+            <p>チーズアカデミーは、チーズ職人養成学校です。チーズの素晴らしさを、自給自足を通じて、できるだけ多くの人に知っていただきたい。そんな思いから、チーズ職人養成学校「チーズアカデミーTOKYO」は歩みを始めています。</p>
+            <p>卒業後、チーズ自給自足のバックアップはもちろんのこと、チーズ職人への就職・転職もサポートします。</p>
+          </div>
+          <figure class="about-photo reveal">
+            <picture>
+              <source srcset="./img/about_03.webp" type="image/webp">
+              <img src="./img/about_03.jpg" alt="チーズの熟成庫で腕を組む、白い帽子のチーズ職人" width="1200" height="800" loading="lazy" decoding="async">
+            </picture>
+            <figcaption>現役のチーズ職人が、講師です。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 COURSE：行にマウスを乗せると、写真がマウスに付いてくる ===== -->
+    <section class="section course" id="course" aria-labelledby="course-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">02</span>
+          <h2 class="section-title" id="course-title"><span class="line"><span>Course</span></span></h2>
+        </div>
+        <p class="section-lead reveal">未経験からでもスタートができるよう、カリキュラムは多くの専門家や現役チーズ職人のアドバイスのもと、作られました。</p>
+
+        <ol class="course-list">
+          <li class="course-row reveal" data-image="./img/course_01.webp">
+            <span class="course-no">(01)</span>
+            <h3 class="course-name">実地研修</h3>
+            <p class="course-desc"><strong>本格的な農園を使った実地研修。</strong>プロも使う広大で環境の整った農園を使い、卒業時には本格的なチーズを自分の力で作れる実践力を養います。</p>
+            <img class="course-thumb" src="./img/course_01.webp" alt="" width="1200" height="800" loading="lazy" decoding="async">
+          </li>
+          <li class="course-row reveal" data-image="./img/course_02.webp">
+            <span class="course-no">(02)</span>
+            <h3 class="course-name">講義</h3>
+            <p class="course-desc"><strong>必要な知識もしっかりと取得。</strong>一流講師陣による、チーズ作りに必要ないろはを余すところなく学べます。栄養学全般を学ぶことも可能です。</p>
+            <img class="course-thumb" src="./img/course_02.webp" alt="" width="1200" height="800" loading="lazy" decoding="async">
+          </li>
+          <li class="course-row reveal" data-image="./img/course_03.webp">
+            <span class="course-no">(03)</span>
+            <h3 class="course-name">卒業制作</h3>
+            <p class="course-desc"><strong>テイスティング審査あり。</strong>最後の2ヶ月間で卒業制作を実施。一般参加の審査で、消費者の目線からも評価を受けられます。</p>
+            <img class="course-thumb" src="./img/course_03.webp" alt="" width="1200" height="800" loading="lazy" decoding="async">
+          </li>
+        </ol>
+      </div>
+      <!-- マウスに付いてくる写真（飾り） -->
+      <div class="float-image" aria-hidden="true"><img src="./img/course_01.webp" alt="" width="1200" height="800"></div>
+    </section>
+
+    <!-- ===== 03 NUMBERS：白抜きの巨大数字が、画面に入ると塗りつぶされる ===== -->
+    <section class="section numbers" id="numbers" aria-labelledby="numbers-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">03</span>
+          <h2 class="section-title" id="numbers-title"><span class="line"><span>Numbers</span></span></h2>
+        </div>
+        <!-- ※チーズアカデミーは架空の学校なので、数字もダミー -->
+        <dl class="number-list">
+          <div class="number-item">
+            <dt>実地研修の農園</dt>
+            <dd><span class="big-num">12</span><span class="unit">か所</span></dd>
+          </div>
+          <div class="number-item">
+            <dt>現役の講師・職人</dt>
+            <dd><span class="big-num">48</span><span class="unit">名</span></dd>
+          </div>
+          <div class="number-item">
+            <dt>卒業制作の期間</dt>
+            <dd><span class="big-num">2</span><span class="unit">ヶ月</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== 04 NEWS：新聞の見出しのような行 ===== -->
+    <section class="section news" id="news" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">04</span>
+          <h2 class="section-title" id="news-title"><span class="line"><span>News</span></span></h2>
+        </div>
+        <ul class="news-list">
+          <li class="news-row reveal">
+            <time datetime="2016-11-18">2016.11.18</time>
+            <h3><a href="#news" class="stretched-link" data-cursor="Read">卒業生コスゲさんのピザ屋「Kosuge Pizza」が渋谷にオープン</a></h3>
+            <span class="news-tag">卒業生</span>
+          </li>
+          <li class="news-row reveal">
+            <time datetime="2016-11-10">2016.11.10</time>
+            <h3><a href="#news" class="stretched-link" data-cursor="Read">一般参加のテイスティング審査会を開催しました</a></h3>
+            <span class="news-tag">イベント</span>
+          </li>
+          <li class="news-row reveal">
+            <time datetime="2016-11-01">2016.11.01</time>
+            <h3><a href="#news" class="stretched-link" data-cursor="Read">実地研修の農園に、北海道の新しい牧場が加わりました</a></h3>
+            <span class="news-tag">お知らせ</span>
+          </li>
+          <li class="news-row reveal">
+            <time datetime="2016-10-20">2016.10.20</time>
+            <h3><a href="#news" class="stretched-link" data-cursor="Read">秋の公開講座「ピザに合うチーズの選び方」受付開始</a></h3>
+            <span class="news-tag">講座</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== MOVIE ===== -->
+    <section class="section movie" aria-labelledby="movie-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">✺</span>
+          <h2 class="section-title" id="movie-title"><span class="line"><span>Movie</span></span></h2>
+        </div>
+        <div class="movie-list">
+          <figure class="movie-item reveal">
+            <div class="movie-frame">
+              <video src="movie/movie01_cheese-life_web.mp4" poster="movie/movie01_cheese-life_poster.webp" width="1280" height="720" muted playsinline loop controls preload="none" data-autoplay aria-label="チーズのある生活：山の牧場、暖炉であぶったチーズをパンにのせるまでのオリジナル映像（音声なし・38秒）"></video>
+            </div>
+            <figcaption>チーズのある生活<br><small>山の牧場から、暖炉の前の食卓まで（38秒・音声なし）</small></figcaption>
+          </figure>
+          <figure class="movie-item reveal">
+            <div class="movie-frame">
+              <video src="movie/movie02_cheese-process_web.mp4" poster="movie/movie02_cheese-process_poster.webp" width="1280" height="720" muted playsinline loop controls preload="none" data-autoplay aria-label="チーズの製造工程：搾乳から熟成までの8つの工程を図で見せるオリジナル映像（音声なし・51秒）"></video>
+            </div>
+            <figcaption>チーズの製造工程<br><small>搾乳から熟成まで、8つの工程（51秒・音声なし）</small></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 ACCESS ===== -->
+    <section class="section access" id="access" aria-labelledby="access-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">05</span>
+          <h2 class="section-title" id="access-title"><span class="line"><span>Access</span></span></h2>
+        </div>
+        <div class="access-grid">
+          <address class="access-address reveal">
+            <p class="access-big">東京都港区北青山<br>3-5-6<br>青朋ビル2F</p>
+            <dl class="access-info">
+              <div><dt>学校名</dt><dd>チーズアカデミーTOKYO</dd></div>
+              <div><dt>郵便番号</dt><dd>〒107-0061</dd></div>
+              <div><dt>TEL</dt><dd>03-5413-5045</dd></div>
+              <div><dt>FAX</dt><dd>03-5413-5046</dd></div>
+              <div><dt>MAIL</dt><dd>dummy@cheeseacademy.tokyo</dd></div>
+            </dl>
+          </address>
+          <div class="access-map reveal">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.394765558122!2d139.71156151492468!3d35.66728053834505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c9fa9e2e881%3A0x35396adb5ba7ce03!2sG&#39;s+ACADEMY+TOKYO!5e0!3m2!1sja!2sjp!4v1519143967597" title="チーズアカデミーTOKYOの地図" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 CONTACT ===== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">06</span>
+          <h2 class="section-title" id="contact-title"><span class="line"><span>Let's make</span></span><span class="line"><span>cheese.</span></span></h2>
+        </div>
+        <p class="section-lead reveal">説明会お申し込み・お問い合わせ。説明会は随時開催中です。<br>
+          <small>※チーズアカデミーは実際には存在しません。送信しても、どこにも送られません。</small></p>
+
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">お名前<span class="req">＊必須</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="山田 太郎" required aria-describedby="name-error">
+              <p class="field-error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="kana">フリガナ</label>
+              <input id="kana" name="kana" type="text" placeholder="ヤマダ タロウ" pattern="[ァ-ヶー\s　]*" aria-describedby="kana-error">
+              <p class="field-error" id="kana-error"></p>
+            </div>
+            <div class="field field-wide">
+              <label for="mail">メールアドレス<span class="req">＊必須</span></label>
+              <input id="mail" name="mail" type="email" autocomplete="email" inputmode="email" placeholder="sample@example.com" required aria-describedby="mail-error">
+              <p class="field-error" id="mail-error"></p>
+            </div>
+            <div class="field field-wide">
+              <label for="trigger">チーズアカデミーを知ったきっかけ</label>
+              <select id="trigger" name="trigger">
+                <option value="">選択してください</option>
+                <option>Google検索</option>
+                <option>SNS</option>
+                <option>紹介</option>
+                <option>たまたま通りかかった</option>
+                <option>その他</option>
+              </select>
+            </div>
+            <fieldset class="field field-wide">
+              <legend>志望動機（複数選択可）</legend>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="reason" value="起業"><span>起業をしたい</span></label>
+                <label class="chip"><input type="checkbox" name="reason" value="就職"><span>チーズ系企業に就職・転職したい</span></label>
+                <label class="chip"><input type="checkbox" name="reason" value="仕事"><span>今の仕事に生かしたい</span></label>
+                <label class="chip"><input type="checkbox" name="reason" value="教養"><span>チーズの教養を身につけたい</span></label>
+              </div>
+            </fieldset>
+            <div class="field field-wide">
+              <label for="detail">詳細</label>
+              <textarea id="detail" name="detail" rows="4" maxlength="500" placeholder="ご質問・ご要望など" aria-describedby="detail-count"></textarea>
+              <p class="field-hint" id="detail-count" aria-live="polite">0 / 500文字</p>
+            </div>
+          </div>
+          <button class="send-button magnetic" type="submit" data-cursor="Send">
+            <span>送信する</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <p><small>&copy; 2016 Cheese Academy Tokyo. All Rights Reserved.</small></p>
+      <a class="to-top" href="#top">Back to top ↑</a>
+    </div>
+    <!-- 画面幅いっぱいの巨大ロゴ文字（下が少し切れるのも演出） -->
+    <p class="footer-giant" aria-hidden="true">CHEESE ACADEMY</p>
+  </footer>
+</body>
+
+</html>
